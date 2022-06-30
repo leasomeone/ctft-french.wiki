@@ -29,5 +29,5 @@ Alternativily you can disable parts of the mod in the configs to reduce memory u
 ## In-Game
 The in-game configuration can be accessed using **Mod Menu** ([curseforge](https://www.curseforge.com/minecraft/mc-mods/modmenu), [modrinth](https://modrinth.com/mod/modmenu)).
 
-##Config file
+## Config file
 The config file is located in `.minecraft\config\ctft.json5`.
