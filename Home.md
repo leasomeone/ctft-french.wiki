@@ -17,6 +17,6 @@ To reduce memory usage disable parts of the mod in the config
 
 
 ## Config
-The in-game config can be accesed using **Mod Menu**
+The in-game config can be accesed using **Mod Menu** ([curseforge](https://www.curseforge.com/minecraft/mc-mods/modmenu), [modrinth](https://modrinth.com/mod/modmenu))
 
 
