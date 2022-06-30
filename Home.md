@@ -1,4 +1,4 @@
-**### PAGE SUMMARY**
+### **PAGE SUMMARY**
 > Usage
 ***
 
