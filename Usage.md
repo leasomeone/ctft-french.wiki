@@ -2,7 +2,7 @@
 ## Mods
 **1. Fabric API** ([curseforge](https://www.curseforge.com/minecraft/mc-mods/fabric-api), [modrinth](https://modrinth.com/mod/fabric-api))
 
-**2.owo lib** ([curseforge](https://www.curseforge.com/minecraft/mc-mods/owo-lib), [modrinth](https://modrinth.com/mod/owo-lib))
+**2. owo lib** ([curseforge](https://www.curseforge.com/minecraft/mc-mods/owo-lib), [modrinth](https://modrinth.com/mod/owo-lib))
 
 **3. ARRP** ([curseforge](https://www.curseforge.com/minecraft/mc-mods/ctft/relations/dependencies), [modrinth](https://modrinth.com/mod/arrp))
 
