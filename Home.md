@@ -1,7 +1,7 @@
 # ;TLDR
 
 ## Requirements
-Requirements are located on the curseforge or on this wiki.
+Requirements are located [here](https://github.com/leabastien/ctft-french/wiki)
 
 ## RAM
 Minimal amount `5120mb`
