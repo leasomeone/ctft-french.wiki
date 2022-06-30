@@ -11,6 +11,7 @@ Minimal amount(playable) `8192mb`
 Recommended amount `infinite`
 
 
+
 To reduce memory usage disable parts of the mod in the config
 
 (Compressed blocks heavily impacts memorey usage)
